@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            background-color: rgb(165, 42, 114);
+        }
+        input{
+            color: rgb(231, 88, 176);
+            background-color: burlywood;
+        }
+        #titulo1{
+            background-color: rgb(239, 186, 186);
+            color: aquamarine;
+        }
+        #titulo2{
+            background-color: blueviolet;
+            color: cadetblue;
+        }
+        #Poema1{
+            color: peru;
+        }
+        #selector1{
+            color: rgb(8, 0, 255);
+        }
+        .noche{
+            color: goldenrod;
+        }
+        .clase{
+            color: forestgreen;
+        }
+        #nombre{
+            color: rgb(213, 96, 54);
+        }
+        .input-pintar{
+            color: grey;
+        }
+        /*Selectro por clase*/
+        /*Seleccionamos por clase*/
+    </style>
+</head>
+<body>
+    <h2 style="color: rgb(218, 112, 126);background-color: rgb(13, 147, 243);">Incluyendo CSS al HTML</h2>
+    <h3 style="color: rgb(207, 86, 232); background-color: rgb(37, 37, 70);" >Tabla de poemas</h3>
+    <table border="1">
+        <tr>
+            <td id="titulo1">
+            POEMAS
+            </td>
+            <td>SELECTOR</td>
+        </tr>
+        <tr>
+        <td id="Poema1">
+          En las noches claras,
+        resuelvo el problema de la soledad del ser.
+        Invito a la luna y con mi sombra somos tres.
+        </td>
+        <td id="selector1">
+            Selector por id (Poema1)
+        </td>
+        </tr>
+        <tr>
+            <td class="noche">
+                En las noches claras,
+                resuelvo el problema de la soledad del ser.
+                Invito a la luna y con mi sobra ya somos 3
+            </td>
+            <td class="clase">
+                Selectpr por clases (noche)
+            </td>
+        </tr>
+    </table><br>
+    <table border="1">
+        <tr>
+            <td>1</td><td>2</td>
+        </tr>
+        <tr>
+            <td>1</td><td>2</td>
+        </tr>
+    </table><br>
+    <input type="text" value="texto ejemplo"><br>
+    <input type="text" value="otro input"><br>
+    <input type="text" value="otro input">
+ 
+    <!--crea un formulario, con 2 imputs de diferente tipo, selecciona por id
+    y class para pintar
+    agregar un textarea y pintar por nombre de etiqueta
+    -->
+    <form>
+        <!--dos inputs de diferentes tipos con id y class-->
+        <label for="">TAREA formulario</label><br>
+        <input type="text" id="nombre" class="input-pintar" placeholder="nombre"><br>
+        <input type="number" id="numero" class="input-pintar" placeholder="numero"><br>
+ 
+        <!--textarea-->
+        <textarea name="mensaje" placeholder="Escribir mensaje aqui"></textarea>
+    </form>
+</body>
+</html>
