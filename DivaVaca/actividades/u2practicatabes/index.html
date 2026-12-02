@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--tablas, table, tr (fila) td(celda)-->
+    <!--unir celdas con colspan, rowspan -->
+    <h2>Ejemplos tablas y formularios</h2>
+    <table border = 1>
+        <!--crear filas-->
+        <tr>
+            <td colspan="3">A</td>
+            <!--eliminamos b y c para q no slagan a un lado -->
+        </tr>
+        <tr>
+              <!--rowspan uniria hacia abajo y elimino I -->
+            <td rowspan = "3">D</td>
+            <td>E</td>
+            <td>F</td>
+        </tr>
+         <tr>
+            <td>G</td>
+            <td>H</td>
+        </tr>
+    </table><br>
+    <!--formularios-->
+     <!--action: define donde se envia la inf-->
+      <!--methods: define que metodo utilizara para eniar
+      la informacion(get, post, put, patch y delete)-->
+    <form action="../../../../Working%20files/Diva%20Desiree%20Vaca%20Montero/U2%20-%20PRACTICA%20TABLE%20-%20FORMS/registrar.php" method="post">
+        <label for="">Registro</label><br>
+        <input type="text"><br>
+        <label for="">Hoja de vida</label><br>
+
+        <textarea name="" id=""></textarea><br>
+        <label for="">Universidad</label><br>
+        <select name="" id="">
+            <option value="">Univalle</option><br>
+            <option value="">U. Evangelica</option><br>
+            <option value="">Upsa</option>
+        </select><br><br>
+
+        <!--tipos de input-->
+        <label for="">digite su contraseña:</label><br>
+        <input type="password"><br>
+        <label for="">escribir correo: </label><br>
+        <input type="email"><br>
+        <label for="">ingrese un numero</label><br>
+        <input type="number" name="" id=""><br>
+        <label for="">numero de telefono:</label>
+        <input type="tel">
+        <label for="">direccion web</label><br>
+        <input type="url"><br>
+        <label for="">busquedas</label><br>
+        <input type="search"><br>
+        <label for="">fecha</label><br>
+        <input type="date"><br>
+        <label for="">hora</label><br>
+        <input type="time"><br>
+        <label for="">date</label><br>
+        <input type="date">
+        <label for="">Ingrese el mes y el año</label><br>
+         <input type="month"><br>
+         <label for="">Ingrese la semana</label><br>
+         <input type="week"><br>
+         <label for="">Seleccione las opciones corectas</label><br>
+         <input type="radio">Opcion<br>
+         <label for="">Seleccione varias opciones</label><br>
+         <input type="checkbox">Opcion 1<br>
+         <input type="checkbox">Opcion 2<br>
+         <input type="checkbox">Opcion 3<br>
+         <label for="">Suba el archivo</label><br>
+         <input type="file"><br>
+         <label for="">Elija un color</label><br>
+         <input type="color"><br>
+         <label for="">Escoja el nivel</label><br>
+         <input type="range"><br>
+         <label for="">Dato oculto</label>
+         <input type="hidden"><br><br>
+         <label for="">Enviar el formulario</label><br>
+         <input type="submit"value = "Enviar formulario"><br>
+         <label for="">Resetear</label><br>
+         <input type="reset"><br>
+         <label for="">Boton</label><br>
+         <input type="button" value = "boton x"><br>
+         <label for="">Enviar imagen</label><br>
+         <input type="image"><br>
+ 
+
+         <!--el submit activa el action y se encarga
+         de enviar ifnormacion a donde yo puse el action-->
+         <input type="reset"value="Nuevo registro">
+        <input type="submit"value="Enviar datos">
+    </form>
+</body>
+</html>
