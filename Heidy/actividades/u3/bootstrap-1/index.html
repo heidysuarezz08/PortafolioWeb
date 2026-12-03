@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <!--enlace a los archivos css de bootstrap-->
+    <link href="../../../bootstrap/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <style>
+        #miboton {
+            background-color: pink;
+            font-family: 'Franklin Gothic Medium',
+                'Arial Narrow', Arial, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Hello, world!</h1>
+    <button type="button" class="btn btn-primary">Boton con bootstrap</button>
+    <button type="button" class="btn btn-danger">Boton Rojo</button>
+    <button id="miboton">Boton sin bootstrap</button>
+    <div class="container-fuid">
+        <div class="row">
+            <div class="col-md" style="background-color: rgb(178, 245, 245);">
+                <div class="card" style="width: 18rem; height: 100%;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-0qLzrYMDJAB1-pBncXZDSrVCmSCNzOpZ5WS0NcX7yVWqvD-PGo0rurU&s=10" class="card-img-top" alt="..">
+                    <div class="card-body">
+                        <h5 class="card-title">Pelicula "The noteebok"</h5>
+                        <p class="card-text"></p>La historia de amor entre Noah y Allie, dos jóvenes de mundos diferentes que se enamoran y luchan por estar juntos a pesar de las dificultades.</p>
+                        <a href="#" class="btn btn-primary">Ver ahora</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md bg-danger">
+                <div class="card" style="width: 18rem;height: 100%;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLvSLCDNO2n8qVY3StDXuPdiRPN_jY0mY9t-0SVBrmA&s=10" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pelicula "La la land" </h5>
+                        <p class="card-text">La historia de Mia, una aspirante a actriz, y Sebastian, un músico de jazz, que se enamoran mientras persiguen sus sueños en Los Ángeles.</p>
+                        <a href="#" class="btn btn-primary">Ver ahora</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md bg-warning">
+                <div class="card" style="width: 18rem; height: 100%;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAxk-cpx6LW8kQ4mQf8z6DoP2GfOBWD3Hdzy1a7swcTw&s=10" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pelicula "About time" </h5>
+                        <p class="card-text">La historia de Tim, un joven que descubre que puede viajar en el tiempo y utiliza ese don para conquistar a Mary y construir una vida junto a ella.</p>
+                        <a href="#" class="btn btn-primary">Ver ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row bg-danger bg-subtle">
+            <div class="col-bg-danger-bg-subtle ">
+                Contenido col1
+            </div>
+            <div class="col bg-info bg-subtle">
+                Contenido col2
+            </div>
+
+        </div>
+    </div>
+    <!--enlace a los archivos js de bootstrap-->
+    <script src="../../../bootstrap/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

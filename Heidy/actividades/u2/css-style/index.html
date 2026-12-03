@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--etiqueta style para colocar reglas CSS-->
+    <style>
+        /*utilizar un selector*/
+        /*por nombre de etiqueta*/
+        table {
+            background-color: brown;
+        }
+
+        input {
+            color: red;
+            background-color: burlywood;
+        }
+
+        /*selector por identificador*/
+        /*se define el atributo id en la etiqueta y seleccionamos con el 
+        simbplo #nombreid*/
+        #titulo1 {
+            background-color: pink;
+            color: white;
+        }
+
+        #titulo2 {
+            background-color: red;
+            color: white;
+        }
+
+        #poema1 {
+            background-color: rgb(201, 82, 201);
+            color: white;
+        }
+
+        #selector1 {
+            background-color: purple;
+            color: white;
+        }
+
+        /*selector por clase*/
+        /*se define el atributo class en la etiqueta y seleccionamos
+        con el simbolo .*/
+        .reina{
+            color: aqua;
+        }
+        .Selector2{
+            color: white;
+        }
+        #textarea1{
+            background-color: aqua;
+            color: red;
+        }
+         #nombre{
+            background-color: green;
+            color: white;
+        }
+         .contraseña{
+            background-color: pink;
+            color: purple;
+        }
+        .email{
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!--css en el html-->
+    <!--
+        1: utilizando la atributo style
+        2: utilizando la etiqueta style
+    -->
+    <h2 style="color: blue; background-color: aqua;">Incluyendo CSS al HTML</h2>
+
+    <h3 style="color: white; background-color: blue;">Tabla de poemas</h3>
+    <table border="1">
+        <tr>
+            <td id="titulo1">
+                POEMA
+            </td>
+            <td id="titulo2">
+                SELECTOR
+            </td>
+        </tr>
+        <tr>
+            <td id="poema1">
+                Podrá nublarse el sol eternamente;
+                Podrá secarse en un instante el mar;
+                Podrá romperse el eje de la tierra
+                Como un débil cristal.
+                ¡Todo sucederá! Podrá la muerte
+                Cubrirme con su fúnebre crespón;
+                Pero jamás en mí podrá apagarse
+                La llama de tu amor.
+            </td>
+            <td id="selector1">
+                selector por id (poema1)
+            </td>
+        </tr>
+        <tr>
+            <td class="reina">
+                Como soy reina y fui mendiga, ahora
+                vivo en puro temblor de que me dejes,
+                y te pregunto, pálida, a cada hora:
+                «¿Estás conmigo aún? ¡Ay, no te alejes!»
+                Quisiera hacer las marchas sonriendo
+                y confiando ahora que has venido;
+                pero hasta en el dormir estoy temiendo
+                y pregunto entre sueños: «¿No te has ido?»
+            </td>
+            <td class = "Selector2">
+                Selector por clase(reina)
+            </td>
+         </tr>
+            </table><br>
+            <table border="1">
+         <tr>
+            <td>1</td>
+            <td>2</td>
+          </tr>
+         <tr>
+            <td>1</td>
+            <td>2</td>
+           </tr>
+            </table><br>
+          <input type="text" value="texto ejemplo"><br>
+            <input type="text" value="otro input"><br>
+            <input type="text" value = "otro input"><br>
+           
+            <!-- crear un formulario, con 2 input de diferentia tipo, 
+            seleccionar por id y class parapintar
+            agregaruna textarea y pintar por nombre de etiqueta-->
+
+            <form action="">
+                <br>
+                <label for="">FORMULARIO</label><br><br>
+                <textarea name="" id="textarea1">Textarea pintado con etiqueta</textarea>
+                <br><label for="">Coloque su nombre de usuario</label><br>
+                <input type="text" id="nombre"><br>
+                <label for="">Coloque su contraseña</label><br>
+                <input type="password" class="contraseña"><br>
+                <label for="">Coloque su correo electronico</label> <br>
+                <input type="email" class="email">
+            </form>
+</body>
+
+</html>
