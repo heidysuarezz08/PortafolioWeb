@@ -1,0 +1,1 @@
+document.getElementById("formulario").addEventListener("submit", function(e){e.preventDefault();document.getElementById("respuesta").textContent="Formulario validado correctamente (demostración).";this.reset();});
