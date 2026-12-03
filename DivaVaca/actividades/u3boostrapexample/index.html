@@ -1,0 +1,477 @@
+
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="VÉRTICE, estudio de arquitectura y diseño contemporáneo.">
+
+    <title>VÉRTICE | Arquitectura y Diseño</title>
+
+    <!-- Bootstrap 5.3 local -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- Plantilla Products -->
+    <link rel="stylesheet" href="assets/css/product.css">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="assets/css/estilos.css">
+
+    <!-- Fotografía de portada -->
+    <style>
+        .hero {
+            background-image:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.55),
+                    rgba(0, 0, 0, 0.55)
+                ),
+                url("assets/img/portada.jpeg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+        }
+
+        .project-photo {
+            display: block;
+            width: 85%;
+            max-width: 500px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px 12px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            .project-photo {
+                width: 95%;
+                height: 260px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header class="site-header sticky-top py-2">
+
+        <nav class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+
+            <a class="brand" href="#inicio">
+                VÉRTICE<span style="color:#ad6e54">.</span>
+            </a>
+
+            <a href="#proyectos">Proyectos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+
+        </nav>
+
+    </header>
+
+    <main id="inicio">
+
+        <!-- PORTADA PRINCIPAL -->
+        <section class="hero position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center">
+
+            <div class="hero-content mx-auto py-5">
+
+                <span class="eyebrow">
+                    ESTUDIO DE ARQUITECTURA · 2026
+                </span>
+
+                <h1 class="fw-bold my-4">
+                    Diseñamos espacios para vivir mejor.
+                </h1>
+
+                <p class="lead">
+                    Arquitectura contemporánea, materiales honestos
+                    y nuevas formas de habitar cada espacio.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+
+                    <a class="btn btn-terracotta btn-lg" href="#proyectos">
+                        Ver proyectos
+                    </a>
+
+                    <a class="btn btn-outline-ivory btn-lg" href="#nosotros">
+                        Conócenos
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TÍTULO DE PROYECTOS -->
+        <section id="proyectos" class="section-heading text-center py-5 px-3">
+
+            <span class="eyebrow dark">
+                PORTAFOLIO
+            </span>
+
+            <h2 class="display-5 fw-bold mt-2">
+                Proyectos que inspiran
+            </h2>
+
+            <p class="lead">
+                Seis ideas, seis maneras de entender el espacio.
+            </p>
+
+        </section>
+
+        <!-- PRIMERA FILA DE PROYECTOS -->
+        <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+
+            <!-- CASA LUZ -->
+            <article class="project-panel panel-ivory me-md-3 pt-4 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+
+                <div class="my-3 py-3">
+
+                    <span class="eyebrow dark">
+                        CASAS RESIDENCIALES
+                    </span>
+
+                    <h2 class="display-5">
+                        Casa Luz
+                    </h2>
+
+                    <p class="lead">
+                        Espacios abiertos, luz natural y calma.
+                    </p>
+
+                </div>
+
+                <img
+                    class="project-photo shadow-sm mx-auto"
+                    src="assets/img/casa-horizonte.jpeg"
+                    alt="Fotografía de Casa Luz, vivienda moderna"
+                    loading="lazy">
+
+            </article>
+
+            <!-- TORRE NORTE -->
+            <article class="project-panel panel-stone me-md-3 pt-4 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+
+                <div class="my-3 py-3">
+
+                    <span class="eyebrow dark">
+                        ARQUITECTURA URBANA
+                    </span>
+
+                    <h2 class="display-5">
+                        Torre Norte
+                    </h2>
+
+                    <p class="lead">
+                        Líneas precisas que transforman la ciudad.
+                    </p>
+
+                </div>
+
+                <img
+                    class="project-photo shadow-sm mx-auto"
+                    src="assets/img/edificio.jpeg"
+                    alt="Fotografía de Torre Norte, edificio moderno"
+                    loading="lazy">
+
+            </article>
+
+        </div>
+
+        <!-- SEGUNDA FILA DE PROYECTOS -->
+        <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+
+            <!-- PATIO VERDE -->
+            <article class="project-panel panel-olive me-md-3 pt-4 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+
+                <div class="my-3 py-3">
+
+                    <span class="eyebrow dark">
+                        INTERIORISMO
+                    </span>
+
+                    <h2 class="display-5">
+                        Patio Verde
+                    </h2>
+
+                    <p class="lead">
+                        Materiales nobles y naturaleza interior.
+                    </p>
+
+                </div>
+
+                <img
+                    class="project-photo shadow-sm mx-auto"
+                    src="assets/img/interior.jpeg"
+                    alt="Fotografía de interior moderno y minimalista"
+                    loading="lazy">
+
+            </article>
+
+            <!-- VILLA SUR -->
+            <article class="project-panel panel-clay me-md-3 pt-4 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+
+                <div class="my-3 py-3">
+
+                    <span class="eyebrow dark">
+                        VIVIENDAS
+                    </span>
+
+                    <h2 class="display-5">
+                        Villa Sur
+                    </h2>
+
+                    <p class="lead">
+                        Diseño contemporáneo conectado al entorno.
+                    </p>
+
+                </div>
+
+                <img
+                    class="project-photo shadow-sm mx-auto"
+                    src="assets/img/villa.jpeg"
+                    alt="Fotografía de Villa Sur, residencia contemporánea"
+                    loading="lazy">
+
+            </article>
+
+        </div>
+
+        <!-- TERCERA FILA DE PROYECTOS -->
+        <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+
+            <!-- ESTUDIO UNO -->
+            <article class="project-panel panel-dark me-md-3 pt-4 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+
+                <div class="my-3 py-3">
+
+                    <span class="eyebrow">
+                        ESPACIOS DE TRABAJO
+                    </span>
+
+                    <h2 class="display-5">
+                        Estudio Uno
+                    </h2>
+
+                    <p class="lead">
+                        Oficinas pensadas para crear y colaborar.
+                    </p>
+
+                </div>
+
+                <img
+                    class="project-photo shadow-sm mx-auto"
+                    src="assets/img/terraza.jpeg"
+                    alt="Fotografía de terraza arquitectónica moderna"
+                    loading="lazy">
+
+            </article>
+
+            <!-- REFUGIO -->
+            <article class="project-panel panel-sand me-md-3 pt-4 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
+
+                <div class="my-3 py-3">
+
+                    <span class="eyebrow dark">
+                        DISEÑO SOSTENIBLE
+                    </span>
+
+                    <h2 class="display-5">
+                        Refugio
+                    </h2>
+
+                    <p class="lead">
+                        Arquitectura eficiente con carácter propio.
+                    </p>
+
+                </div>
+
+                <img
+                    class="project-photo shadow-sm mx-auto"
+                    src="assets/img/recidencia-bosque.jpeg"
+                    alt="Fotografía de vivienda moderna rodeada de naturaleza"
+                    loading="lazy">
+
+            </article>
+
+        </div>
+
+        <!-- SOBRE NOSOTROS -->
+        <section id="nosotros" class="story text-center py-5 px-4">
+
+            <span class="eyebrow dark">
+                NUESTRA VISIÓN
+            </span>
+
+            <h2 class="display-5 fw-bold my-3">
+                La forma sigue a la vida.
+            </h2>
+
+            <p class="lead mx-auto" style="max-width:750px">
+
+                En VÉRTICE creemos que la arquitectura debe conectar
+                a las personas con su entorno.
+
+                Combinamos funcionalidad, estética y sostenibilidad
+                en cada propuesta, creando espacios que responden
+                a las necesidades de quienes los habitan.
+
+            </p>
+
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="container py-5">
+
+            <div class="text-center mb-5">
+
+                <span class="eyebrow dark">
+                    LO QUE HACEMOS
+                </span>
+
+                <h2 class="display-5 fw-bold">
+                    Nuestros servicios
+                </h2>
+
+                <p class="lead">
+                    Soluciones creativas para cada espacio.
+                </p>
+
+            </div>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-4">
+
+                    <h3>
+                        01 · Arquitectura
+                    </h3>
+
+                    <p>
+                        Diseño de viviendas, edificios y espacios
+                        comerciales con propuestas modernas
+                        y funcionales.
+                    </p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h3>
+                        02 · Interiorismo
+                    </h3>
+
+                    <p>
+                        Creación de ambientes cómodos,
+                        elegantes y con identidad propia,
+                        aprovechando cada espacio.
+                    </p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h3>
+                        03 · Remodelación
+                    </h3>
+
+                    <p>
+                        Transformación y renovación de espacios
+                        existentes para mejorar su estética,
+                        comodidad y funcionalidad.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LLAMADO A LA ACCIÓN -->
+        <section class="closing text-center p-5 m-md-3">
+
+            <h2 class="display-5 fw-bold">
+                Tu idea merece un gran espacio.
+            </h2>
+
+            <p class="lead">
+                Imaginemos juntos tu próximo proyecto.
+            </p>
+
+            <a class="btn btn-terracotta" href="#contacto">
+                Contáctanos
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="footer container py-5">
+
+        <div class="row g-4">
+
+            <div class="col-md-5">
+
+                <h3 class="brand">
+                    VÉRTICE.
+                </h3>
+
+                <p>
+                    Arquitectura, diseño y nuevas perspectivas.
+                </p>
+
+                <small>
+                    © 2026 VÉRTICE · Proyecto académico
+                </small>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h5>Explora</h5>
+
+                <p>
+                    <a href="#proyectos">Proyectos</a>
+                </p>
+
+                <p>
+                    <a href="#nosotros">Nosotros</a>
+                </p>
+
+                <p>
+                    <a href="#servicios">Servicios</a>
+                </p>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5>Contacto</h5>
+
+                <p>Santa Cruz, Bolivia</p>
+
+                <p>
+                    Estudio ficticio para demostración académica.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript Bootstrap 5.3 local -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

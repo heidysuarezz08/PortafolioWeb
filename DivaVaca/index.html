@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio de Diva Vaca</title>
+  <style>
+    /* Variables globales para personalizar fácilmente colores y tiempos */
+    :root {
+      --bg-page: #f8fafc;
+      --surface: #ffffff;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      /* Curva suave tipo "resorte" sin rebote excesivo */
+      --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 1.5rem;
+    }
+
+    /* =========================================
+       TARJETA MODERNA (CARD)
+       ========================================= */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 340px;
+      box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05),
+                  0 2px 4px -2px rgba(15, 23, 42, 0.05);
+      transition: transform 0.35s var(--ease-smooth),
+                  box-shadow 0.35s var(--ease-smooth),
+                  border-color 0.35s var(--ease-smooth);
+    }
+
+    /* Efecto hover en la tarjeta: elevación sutil y sombra profunda */
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(79, 70, 229, 0.3);
+      box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.1),
+                  0 8px 10px -6px rgba(15, 23, 42, 0.08);
+    }
+
+    .card h3 {
+      margin: 0 0 0.75rem;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      margin: 0 0 1.5rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    /* =========================================
+       BOTÓN MODERNO (BUTTON)
+       ========================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+      transition: background-color 0.25s ease,
+                  transform 0.25s var(--ease-smooth),
+                  box-shadow 0.25s var(--ease-smooth);
+    }
+
+    /* Efecto hover en el botón */
+    .btn:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(79, 70, 229, 0.35);
+    }
+
+    /* Efecto al hacer clic (Active) */
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
+    }
+
+    /* Animación sutil para un ícono dentro del botón */
+    .btn .icon {
+      transition: transform 0.25s var(--ease-smooth);
+    }
+
+    .btn:hover .icon {
+      transform: translateX(4px);
+    }
+
+    /* =========================================
+       DISEÑO DE LA PÁGINA (portada, filtros y rejilla)
+       ========================================= */
+    .contenedor {
+      width: 100%;
+      max-width: 1100px;
+      align-self: flex-start;
+    }
+
+    .encabezado {
+      text-align: center;
+      padding: 2rem 0 1.5rem;
+    }
+    .encabezado h1 { margin: 0 0 .4rem; font-size: 2.4rem; }
+    .encabezado p { margin: 0; color: var(--text-muted); }
+    .volver {
+      display: inline-block;
+      margin-bottom: 1rem;
+      color: var(--primary);
+      text-decoration: none;
+      font-size: .9rem;
+    }
+    .volver:hover { text-decoration: underline; }
+
+    .filtros {
+      display: flex; flex-wrap: wrap; gap: .5rem;
+      justify-content: center;
+      margin-bottom: 1.8rem;
+    }
+    .filtros button {
+      font: inherit; font-size: .9rem;
+      background: var(--surface);
+      color: var(--primary);
+      border: 1px solid var(--border-color);
+      padding: .4rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color .25s ease, color .25s ease, border-color .25s ease;
+    }
+    .filtros button:hover { border-color: var(--primary); }
+    .filtros button.activo {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .lista {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding-bottom: 2rem;
+    }
+    .lista .card {
+      max-width: none;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1.6rem;
+    }
+    .lista .card p { flex: 1; }
+
+    /* Vista previa: la página real del trabajo, en miniatura */
+    .vista {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      margin-bottom: 1.1rem;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: #fff;
+    }
+    .vista iframe {
+      position: absolute; top: 0; left: 0;
+      width: 400%; height: 400%;
+      transform: scale(.25);
+      transform-origin: 0 0;
+      border: 0;
+      pointer-events: none;   /* el clic lo recibe la tarjeta, no la miniatura */
+      background: #fff;
+    }
+    /* Cuadro para documentos Word, que el navegador no puede mostrar */
+    .vista .archivo {
+      width: 100%; height: 100%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: .3rem;
+      background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 2rem;
+      letter-spacing: .1em;
+    }
+    .vista .archivo small {
+      font-size: .8rem; font-weight: 500; letter-spacing: 0;
+      color: var(--text-muted);
+    }
+    .etiqueta {
+      display: inline-block;
+      margin-bottom: .8rem;
+      padding: .2rem .7rem;
+      border-radius: 999px;
+      background: #eef2ff;
+      color: var(--primary);
+      font-size: .75rem;
+      font-weight: 600;
+    }
+
+    .pie-pagina {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: .85rem;
+      padding: 1rem 0 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="encabezado">
+      <a class="volver" href="../index.html">&larr; Volver al inicio</a>
+      <h1>Diva Vaca</h1>
+      <p>Portafolio de Programación Web I &middot; Mis actividades del semestre</p>
+    </header>
+
+    <div class="filtros" id="filtros"></div>
+    <main class="lista" id="lista-actividades"></main>
+
+    <div class="pie-pagina">Diva Vaca &middot; Programación Web I</div>
+  </div>
+
+  <script>
+    /*
+      LISTA DE ACTIVIDADES
+      Para cambiar algo, edita solo esta lista:
+        titulo      = nombre de la actividad (si empieza con "U2 - ..." se agrupa en la Unidad 2)
+        descripcion = qué objetivo tenía y qué hiciste
+        carpeta     = nombre exacto de la carpeta dentro de "actividades"
+        pagina      = archivo que se abre al hacer clic (HTML, PDF o DOCX dentro de esa carpeta)
+    */
+    const actividades = [
+      { titulo: "Mapas mentales - Consumo de APIs", descripcion: "Mapas mentales sobre el consumo de APIs.", carpeta: "mapasmentalesconsumodeapis", pagina: "Mapas mentales - Consumo de APIs.pdf" },
+      { titulo: "Trabajo colaborativo", descripcion: "Trabajo realizado en equipo durante el semestre.", carpeta: "trabajocolaborativos", pagina: "index.html" },
+      { titulo: "U1 - Resolución de cuestionarios", descripcion: "Resolución de los cuestionarios de la unidad 1.", carpeta: "u1resolucioncuestionarios", pagina: "U1 - cuestionario - DIVA VACA.docx" },
+      { titulo: "U2 - Actividad programada fuera de horario", descripcion: "Actividad de la unidad 2 desarrollada fuera del horario de clase.", carpeta: "u2actividadfeuradehorario", pagina: "index.html" },
+      { titulo: "U2 - Prácticas de CSS", descripcion: "Práctica de CSS con archivo externo y otros estilos.", carpeta: "u2csspracticas", pagina: "index.html" },
+      { titulo: "U2 - CSS y STYLE", descripcion: "Práctica de estilos con CSS y la etiqueta style.", carpeta: "u2csysstyles", pagina: "index.html" },
+      { titulo: "U2 - HTML práctica 1", descripcion: "Primera práctica de HTML con la estructura básica de una página.", carpeta: "u2htmlpractica", pagina: "index.html" },
+      { titulo: "U2 - Modelo de cajas (ejemplos)", descripcion: "Ejemplos del modelo de cajas: márgenes, bordes y relleno.", carpeta: "u2modelocajasejemplos", pagina: "index.html" },
+      { titulo: "U2 - Práctica de tablas y formularios", descripcion: "Práctica con tablas y formularios en HTML.", carpeta: "u2practicatabes", pagina: "index.html" },
+      { titulo: "U3 - Bootstrap en local - IA", descripcion: "Uso de Bootstrap en local con ayuda de inteligencia artificial.", carpeta: "u3boostrap", pagina: "index.html" },
+      { titulo: "U3 - Bootstrap 1", descripcion: "Primera práctica con Bootstrap.", carpeta: "u3boostrap1", pagina: "index.html" },
+      { titulo: "U3 - Bootstrap examples", descripcion: "Ejemplos de componentes de Bootstrap.", carpeta: "u3boostrapexample", pagina: "index.html" },
+      { titulo: "U4 - Selectores en JS", descripcion: "Práctica de selección de elementos con JavaScript.", carpeta: "u4selectoresjs", pagina: "index.html" },
+      { titulo: "U5 - Alternativas", descripcion: "Actividad de alternativas de la unidad 5.", carpeta: "u5alternativas", pagina: "DIVA VACA.docx" },
+      { titulo: "U5 - Repositorio en GitHub", descripcion: "Creación y uso de un repositorio en GitHub.", carpeta: "u5repositoriogithub", pagina: "experiencia.html" }
+    ];
+
+    // Calcula la unidad de cada actividad a partir de su título
+    actividades.forEach(function (a) {
+      const m = a.titulo.match(/^U(\d)/);
+      a.unidad = m ? "Unidad " + m[1] : "Otros";
+    });
+
+    const lista = document.getElementById("lista-actividades");
+    const contenedorFiltros = document.getElementById("filtros");
+
+    // Botones de filtro: Todas, Unidad 1, Unidad 2... y Otros al final
+    const unidades = Array.from(new Set(actividades.map(function (a) { return a.unidad; })))
+      .sort(function (x, y) {
+        if (x === "Otros") return 1;
+        if (y === "Otros") return -1;
+        return x.localeCompare(y);
+      });
+    const filtros = ["Todas"].concat(unidades);
+
+    function dibujarFiltros(activo) {
+      contenedorFiltros.innerHTML = filtros.map(function (f) {
+        const clase = f === activo ? "activo" : "";
+        return '<button type="button" class="' + clase + '" data-filtro="' + f + '">' + f + '</button>';
+      }).join("");
+    }
+
+    function dibujarTarjetas(filtro) {
+      const visibles = actividades.filter(function (a) {
+        return filtro === "Todas" || a.unidad === filtro;
+      });
+      lista.innerHTML = visibles.map(function (a) {
+        // encodeURI permite nombres con espacios y tildes (ej. "DIVA VACA.docx")
+        const ruta = encodeURI("actividades/" + a.carpeta + "/" + a.pagina);
+        const extension = a.pagina.split(".").pop().toLowerCase();
+        const textoBoton = extension === "html" ? "Ver trabajo completo"
+                         : extension === "pdf" ? "Abrir documento"
+                         : "Descargar documento";
+        // Los PDF y Word se abren en una pestaña nueva (el Word se descarga)
+        const destino = extension === "html" ? '' : ' target="_blank" rel="noopener"';
+
+        // Vista previa: HTML y PDF muestran el trabajo real en miniatura; Word, un cuadro con su tipo
+        let previa;
+        if (extension === "html") {
+          previa = '<iframe src="' + ruta + '" title="Vista previa de ' + a.titulo + '" loading="lazy" tabindex="-1"></iframe>';
+        } else if (extension === "pdf") {
+          previa = '<iframe src="' + ruta + '#toolbar=0&navpanes=0&scrollbar=0" title="Vista previa de ' + a.titulo + '" loading="lazy" tabindex="-1"></iframe>';
+        } else {
+          previa = '<div class="archivo">WORD<small>Documento</small></div>';
+        }
+
+        return '' +
+          '<article class="card">' +
+            '<a class="vista" href="' + ruta + '"' + destino + ' aria-label="Abrir ' + a.titulo + '">' + previa + '</a>' +
+            '<span class="etiqueta">' + a.unidad + '</span>' +
+            '<h3>' + a.titulo + '</h3>' +
+            '<p>' + a.descripcion + '</p>' +
+            '<a class="btn" href="' + ruta + '"' + destino + '>' + textoBoton + ' <span class="icon">&rarr;</span></a>' +
+          '</article>';
+      }).join("");
+    }
+
+    contenedorFiltros.addEventListener("click", function (e) {
+      const boton = e.target.closest("button[data-filtro]");
+      if (!boton) return;
+      const filtro = boton.getAttribute("data-filtro");
+      dibujarFiltros(filtro);
+      dibujarTarjetas(filtro);
+    });
+
+    dibujarFiltros("Todas");
+    dibujarTarjetas("Todas");
+  </script>
+</body>
+</html>

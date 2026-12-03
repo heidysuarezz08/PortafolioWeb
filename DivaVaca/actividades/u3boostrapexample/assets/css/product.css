@@ -1,0 +1,2 @@
+/* Complemento de la plantilla Products */
+.flex-md-equal>*{flex:1}@media(min-width:768px){.flex-md-equal{display:flex}}
