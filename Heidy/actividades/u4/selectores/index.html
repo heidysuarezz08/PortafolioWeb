@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mac DeMarco | Mi música</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f1e8;
+            color: #293b2b;
+        }
+
+        header {
+            background-color: #293b2b;
+            color: #f5f1e8;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 10px;
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: #f5f1e8;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: #c7d6a5;
+        }
+
+        .portada {
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .portada img {
+            width: 260px;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid #d7dfc2;
+        }
+
+        .descripcion {
+            max-width: 600px;
+            margin: 15px auto;
+            line-height: 1.6;
+        }
+
+        button {
+            background-color: #526c48;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #354b32;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .cancion {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px #00000015;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .cancion:hover {
+            transform: translateY(-5px);
+        }
+
+        .cancion img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .seleccionada {
+            background-color: #dce7cf;
+            border: 2px solid #526c48;
+        }
+
+        .favoritas {
+            text-align: center;
+            padding: 20px;
+            background-color: #e7e9dc;
+            margin-top: 30px;
+        }
+
+        .favoritas label {
+            display: block;
+            margin: 12px;
+        }
+
+        #mensaje {
+            font-weight: bold;
+            color: #526c48;
+        }
+
+        footer {
+            background-color: #293b2b;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+    </style>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="titulo">Mac DeMarco</h1>
+        <p>Un poco de música para relajarse</p>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#albumes">Álbumes</a>
+            <a href="#canciones">Canciones</a>
+        </nav>
+    </header>
+
+    <section class="portada" id="inicio">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7rsonmUwtoTC8A7qyi-q5vF_Oq9Ql863F_36X44hUQQ&s=10"
+             alt="Fotografía de un músico">
+
+        <h2>Conoce a Mac DeMarco</h2>
+
+        <p class="descripcion">
+            Mac DeMarco es un cantante, compositor y músico canadiense.
+            Su estilo combina el indie rock con melodías relajadas y un sonido muy personal.
+        </p>
+
+        <button id="botonInfo">Conocer más</button>
+    </section>
+
+    <h2 id="albumes">Álbumes destacados</h2>
+
+    <div class="contenedor">
+        <div class="cancion">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF2rwD75oqZFm7CSDCPoygbUWD5BhRx5JuEH2xM3xzTw&s=10"
+                 alt="Álbum 2">
+            <h3>2</h3>
+            <p>2012</p>
+        </div>
+
+        <div class="cancion">
+            <img src="https://f4.bcbits.com/img/a2357484675_10.jpg"
+                 alt="Álbum Salad Days">
+            <h3>Salad Days</h3>
+            <p>2014</p>
+        </div>
+
+        <div class="cancion">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStzTQD0fygM0Xf_0RBZoTJUboguUK2gpy26Ao1mEzFTA&s=10"
+                 alt="Álbum This Old Dog">
+            <h3>This Old Dog</h3>
+            <p>2017</p>
+        </div>
+    </div>
+
+    <h2 id="canciones">Canciones populares</h2>
+
+    <div class="contenedor">
+        <div class="cancion">
+            <h3>Chamber of Reflection</h3>
+            <p>Una de sus canciones más conocidas.</p>
+        </div>
+
+        <div class="cancion">
+            <h3>My Kind of Woman</h3>
+            <p>Una canción tranquila y romántica.</p>
+        </div>
+
+        <div class="cancion">
+            <h3>For the First Time</h3>
+            <p>Parte del álbum Salad Days.</p>
+        </div>
+
+        <div class="cancion">
+            <h3>Let Her Go</h3>
+            <p>Una canción de su álbum 2.</p>
+        </div>
+    </div>
+
+    <section class="favoritas">
+        <h2>¿Cuál es tu favorita?</h2>
+
+        <label>
+            <input type="radio" name="favorita" value="Chamber of Reflection">
+            Chamber of Reflection
+        </label>
+
+        <label>
+            <input type="radio" name="favorita" value="My Kind of Woman">
+            My Kind of Woman
+        </label>
+
+        <label>
+            <input type="radio" name="favorita" value="For the First Time">
+            For the First Time
+        </label>
+
+        <p id="mensaje">Elige una canción para mostrar tu favorita.</p>
+    </section>
+
+    <footer>
+        <p>Una pequeña página dedicada a Mac DeMarco ♡</p>
+    </footer>
+
+</body>
+</html>

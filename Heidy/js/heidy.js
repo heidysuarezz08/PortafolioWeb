@@ -1,0 +1,1 @@
+document.querySelectorAll('.filtro').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filtro').forEach(x=>{x.classList.toggle('activo',x===b);x.setAttribute('aria-pressed',String(x===b));});document.querySelectorAll('.unidad').forEach(s=>s.hidden=b.dataset.unidad!=='todas'&&s.id!==b.dataset.unidad);}));

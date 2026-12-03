@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+
+    background-color: #f4f1ea;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1 {
+    color: #374151;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.introduccion {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* TABLA */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+
+    border: 1px solid #cfcfcf;
+}
+
+
+/* ENCABEZADOS */
+
+th {
+    padding: 14px;
+
+    background-color: #d6a84f;
+
+    color: #292929;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    text-align: center;
+
+    border: 1px solid #b99a54;
+}
+
+
+/* CELDAS */
+
+td {
+    padding: 13px;
+
+    border: 1px solid #d5d5d5;
+
+    vertical-align: middle;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* IMÁGENES */
+
+td img {
+    width: 110px;
+
+    height: 75px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+
+    border: 2px solid #ddd;
+}
+
+
+/* NOMBRE DE LA CARRERA */
+
+.nombre {
+    color: #374151;
+
+    font-family: Georgia, serif;
+
+    font-size: 16px;
+
+    font-weight: bold;
+}
+
+
+/* ICONOS */
+
+.icono-carrera {
+    text-align: center;
+
+    font-size: 28px;
+}
+
+
+/* COLORES DE LAS FILAS */
+
+tbody tr:nth-child(1) {
+    background-color: #f0f4ff;
+}
+
+tbody tr:nth-child(2) {
+    background-color: #fff5f3;
+}
+
+tbody tr:nth-child(3) {
+    background-color: #f4f8f2;
+}
+
+tbody tr:nth-child(4) {
+    background-color: #fffaf0;
+}
+
+tbody tr:nth-child(5) {
+    background-color: #f6f2fa;
+}
+
+
+/* AL PASAR EL MOUSE */
+
+tbody tr:hover {
+    background-color: #e8e0cc;
+}
